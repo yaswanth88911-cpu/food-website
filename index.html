@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">Loading...</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h1 class="logo">🍽 MyRestaurant</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="overlay">
+    <h2>DELICIOUS BREAKFAST</h2>
+    <p>Experience the best food in town</p>
+    <button>Explore Menu</button>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature">🍳 Breakfast</div>
+  <div class="feature">🍛 Lunch</div>
+  <div class="feature">🍲 Dinner</div>
+  <div class="feature">🍹 Drinks</div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <h2>MAIN MENU</h2>
+
+  <div class="menu-grid">
+    <div class="item"><h3>Chicken Wings</h3><p>₹250</p></div>
+    <div class="item"><h3>Green Salad</h3><p>₹180</p></div>
+    <div class="item"><h3>Eggs Any Style</h3><p>₹150</p></div>
+    <div class="item"><h3>Spicy Olives</h3><p>₹200</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <h2>FOOD GALLERY</h2>
+  <div class="gallery-grid">
+    <img src="images/food1.jpg">
+    <img src="images/food2.jpg">
+    <img src="images/food3.jpg">
+    <img src="images/food4.jpg">
+  </div>
+</section>
+
+<!-- CHEF -->
+<section class="chef">
+  <div class="chef-text">
+    <h2>Meet Our Chef</h2>
+    <p>Passionate about delivering unforgettable taste.</p>
+  </div>
+  <img src="images/chef.jpg">
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Amazing restaurant experience awaits you</h2>
+  <button onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
+    Book a Table
+  </button>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>BOOK A TABLE</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/918891130783" class="whatsapp" target="_blank">💬</a>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 MyRestaurant</p>
+</footer>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+</body>
+</html>
