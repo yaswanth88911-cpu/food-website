@@ -2,105 +2,169 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Bites | Modern Dining Experience</title>
   <link rel="stylesheet" href="style.css">
-
-  <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<!-- LOADER -->
-<div id="loader">Loading...</div>
+<div id="loader">
+  <div class="spinner"></div>
+  <p>Urban Bites is preparing...</p>
+</div>
 
-<!-- NAVBAR -->
 <header class="navbar">
-  <h1 class="logo">🍽 MyRestaurant</h1>
+  <h1 class="logo">🍴 Urban Bites</h1>
   <nav>
     <a href="#home">Home</a>
+    <a href="#about">About</a>
     <a href="#menu">Menu</a>
     <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-btn">Book Now</a>
   </nav>
 </header>
 
-<!-- HERO -->
 <section id="home" class="hero">
+  <div class="slider-container">
+    <div class="slide active" style="background-image: url('images/food1.jpg');"></div>
+    <div class="slide" style="background-image: url('images/food2.jpg');"></div>
+    <div class="slide" style="background-image: url('images/food3.jpg');"></div>
+  </div>
   <div class="overlay">
-    <h2>DELICIOUS BREAKFAST</h2>
-    <p>Experience the best food in town</p>
-    <button>Explore Menu</button>
+    <h2>TASTE THE CITY</h2>
+    <p>Premium flavors meet urban lifestyle. Experience the best culinary journey in Kerala.</p>
+    <div class="hero-btns">
+        <button onclick="scrollToSection('#menu')">Explore Menu</button>
+        <button class="btn-outline" onclick="scrollToSection('#contact')">Book Table</button>
+    </div>
   </div>
 </section>
 
-<!-- FEATURES -->
+<section id="about" class="about-split">
+  <div class="about-images">
+    <div class="main-img-box">
+        <img src="images/food4.jpg" alt="Signature Dish" class="main-about-img">
+    </div>
+    <div class="floating-img-box">
+        <img src="images/chef.jpg" alt="Our Executive Chef" class="floating-img">
+    </div>
+  </div>
+  <div class="about-content">
+    <span class="subtitle">The Urban Story</span>
+    <h2>Exquisite taste in the heart of the city</h2>
+    <p>Urban Bites brings a fresh perspective to dining. We combine local Kerala ingredients with international culinary techniques to create something truly unique for the modern palate.</p>
+    <p>Our kitchen is driven by passion, sourcing only the freshest farm-to-table components to ensure every bite is a celebration.</p>
+    <button class="btn-arrow" onclick="scrollToSection('#menu')">Discover Our Menu →</button>
+  </div>
+</section>
+
 <section class="features">
-  <div class="feature">🍳 Breakfast</div>
-  <div class="feature">🍛 Lunch</div>
-  <div class="feature">🍲 Dinner</div>
-  <div class="feature">🍹 Drinks</div>
+  <div class="feature-card">
+    <div class="icon">🍳</div>
+    <h3>Breakfast</h3>
+    <p>Fresh starts and artisan coffee for the urban professional.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🍛</div>
+    <h3>Lunch</h3>
+    <p>Fuel your afternoon with our signature spicy bowls and meals.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🍲</div>
+    <h3>Dinner</h3>
+    <p>Sophisticated flavors and cozy vibes for your evenings.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🍹</div>
+    <h3>Drinks</h3>
+    <p>Hand-crafted refreshments and mocktails to cool your day.</p>
+  </div>
 </section>
 
-<!-- MENU -->
 <section id="menu" class="menu">
-  <h2>MAIN MENU</h2>
-
+  <span class="subtitle">Selection</span>
+  <h2>URBAN FAVORITES</h2>
   <div class="menu-grid">
-    <div class="item"><h3>Chicken Wings</h3><p>₹250</p></div>
-    <div class="item"><h3>Green Salad</h3><p>₹180</p></div>
-    <div class="item"><h3>Eggs Any Style</h3><p>₹150</p></div>
-    <div class="item"><h3>Spicy Olives</h3><p>₹200</p></div>
+    
+    <div class="item">
+      <div class="item-info">
+        <h3>Urban Hot Wings</h3>
+        <p>Crispy, double-fried chicken wings tossed in our signature honey-chilli glaze. Served with a cool house-made ranch dip.</p>
+      </div>
+      <div class="price">₹250</div>
+    </div>
+
+    <div class="item">
+      <div class="item-info">
+        <h3>The Harvest Green Salad</h3>
+        <p>Organic baby spinach and arugula topped with cherry tomatoes, toasted walnuts, and a zesty lemon-tahini dressing.</p>
+      </div>
+      <div class="price">₹180</div>
+    </div>
+
+    <div class="item">
+      <div class="item-info">
+        <h3>Artisan Eggs Any Style</h3>
+        <p>Three farm-fresh eggs cooked to your preference. Served with toasted sourdough, herbed butter, and sautéed mushrooms.</p>
+      </div>
+      <div class="price">₹150</div>
+    </div>
+
+    <div class="item">
+      <div class="item-info">
+        <h3>Mediterranean Spicy Olives</h3>
+        <p>Hand-picked olives marinated in cold-pressed olive oil, infused with garlic, rosemary, and Kerala red chilli flakes.</p>
+      </div>
+      <div class="price">₹200</div>
+    </div>
+
   </div>
 </section>
 
-<!-- GALLERY -->
 <section id="gallery" class="gallery">
-  <h2>FOOD GALLERY</h2>
-  <div class="gallery-grid">
-    <img src="images/food1.jpg">
-    <img src="images/food2.jpg">
-    <img src="images/food3.jpg">
-    <img src="images/food4.jpg">
-  </div>
+    <span class="subtitle">Visuals</span>
+    <h2>FOOD GALLERY</h2>
+    <div class="gallery-grid">
+      <div class="img-container"><img src="images/food1.jpg" alt="Gallery 1"></div>
+      <div class="img-container"><img src="images/food2.jpg" alt="Gallery 2"></div>
+      <div class="img-container"><img src="images/food3.jpg" alt="Gallery 3"></div>
+      <div class="img-container"><img src="images/food4.jpg" alt="Gallery 4"></div>
+    </div>
 </section>
 
-<!-- CHEF -->
-<section class="chef">
-  <div class="chef-text">
-    <h2>Meet Our Chef</h2>
-    <p>Passionate about delivering unforgettable taste.</p>
-  </div>
-  <img src="images/chef.jpg">
-</section>
-
-<!-- CTA -->
-<section class="cta">
-  <h2>Amazing restaurant experience awaits you</h2>
-  <button onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
-    Book a Table
-  </button>
-</section>
-
-<!-- CONTACT -->
 <section id="contact" class="contact">
-  <h2>BOOK A TABLE</h2>
-  <form>
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
-    <textarea placeholder="Your Message"></textarea>
-    <button type="submit">Submit</button>
-  </form>
+  <div class="contact-container">
+      <h2>RESERVE A BITE</h2>
+      <p>Secure your table at Urban Bites for an unforgettable experience.</p>
+      <form id="bookingForm">
+        <div class="input-group">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+        </div>
+        <textarea placeholder="Special Requests (e.g. Birthday, Allergies, Date & Time)"></textarea>
+        <button type="submit">Confirm Reservation</button>
+      </form>
+  </div>
 </section>
 
-<!-- WHATSAPP BUTTON -->
-<a href="https://wa.me/918891130783" class="whatsapp" target="_blank">💬</a>
-
-<!-- FOOTER -->
 <footer>
-  <p>© 2026 MyRestaurant</p>
+  <div class="footer-content">
+      <div class="footer-section">
+          <h3>🍴 Urban Bites</h3>
+          <p>Redefining the city's food culture. Quality ingredients, urban vibes.</p>
+      </div>
+      <div class="footer-section">
+          <h4>Explore</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+      </div>
+  </div>
+  <div class="footer-bottom">
+      <p>© 2026 Urban Bites Kerala. All Rights Reserved.</p>
+  </div>
 </footer>
 
-<!-- SCRIPT -->
 <script src="script.js"></script>
 </body>
 </html>
